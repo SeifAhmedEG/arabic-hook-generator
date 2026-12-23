@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولّد هوكس ريلز وشورتس عربي مجانًا | 10 هوكس جاهزة لموضوعك</title>
+<meta name="description" content="أداة عربية مجانية تولّد 10 هوكس قوية لريلز إنستجرام وفيسبوك وشورتس يوتيوب وتيك توك حسب النيش والموضوع، مع كابشن جاهز ونسخ بضغطة واحدة. من غير تسجيل.">
+<meta name="keywords" content="هوكس ريلز, مولد هوكس, هوك فيديو قصير, سكربت شورتس, كابشن ريلز, أفكار ريلز, هوكس عربي">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مولّد هوكس ريلز وشورتس عربي مجانًا">
+<meta property="og:description" content="اختار النيش واكتب الموضوع، وخد 10 هوكس عربية جاهزة مع كابشن مقترح. مجانًا ومن غير تسجيل.">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"مولّد هوكس ريلز وشورتس عربي","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"description":"أداة عربية مجانية لتوليد هوكس فيديوهات قصيرة حسب النيش والموضوع مع كابشن مقترح."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"إيه هو الهوك في الريلز والشورتس؟","acceptedAnswer":{"@type":"Answer","text":"الهوك هو أول جملة أو أول ثانيتين في الفيديو القصير، ووظيفته يوقف المشاهد عن التمرير ويخليه يكمل. الهوك القوي بيعد بحاجة مثيرة أو بيفتح سؤال إجابته في آخر الفيديو."}},
+{"@type":"Question","name":"إزاي أكتب هوك يشد من أول ثانيتين؟","acceptedAnswer":{"@type":"Answer","text":"استخدم قالب مثبت: ممنوع أو تحذير، سر محدش بيقوله، رقم صادم، سؤال مباشر، أو مقارنة قبل وبعد. وحط أهم كلمة في أول الجملة وخلي الهوك قصير."}},
+{"@type":"Question","name":"هل الأداة مجانية؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، الأداة مجانية بالكامل ومن غير تسجيل، وكل التوليد بيحصل في متصفحك من غير ما بياناتك تتبعت لأي خادم."}}
+]}
+</script>
+<style>
+:root{--bg:#0a1930;--bg2:#0d2a4a;--card:#10263f;--line:#1e3f63;--text:#eef4ff;--muted:#a9c0dd;--accent:#ff7a1a;--accent2:#00c8ff;--ok:#2ecc8f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(160deg,var(--bg),var(--bg2));color:var(--text);line-height:1.8;min-height:100vh}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{text-align:center;padding:26px 0 8px}
+.badge{display:inline-block;background:rgba(255,122,26,.16);color:#ffb37a;border:1px solid rgba(255,122,26,.45);border-radius:999px;padding:2px 16px;font-size:.9rem;margin-bottom:14px}
+h1{font-size:2.1rem;line-height:1.4}
+h1 .hl{color:var(--accent2)}
+.sub{color:var(--muted);margin-top:10px;font-size:1.05rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:26px}
+label{display:block;font-weight:700;margin-bottom:8px}
+.niches{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.niche{border:1px solid var(--line);background:#0b1e35;color:var(--text);border-radius:999px;padding:8px 20px;cursor:pointer;font-size:1rem;font-family:inherit;transition:.15s}
+.niche:hover{border-color:var(--accent2)}
+.niche.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+input[type=text]{width:100%;background:#0b1e35;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:14px 16px;font-size:1.05rem;font-family:inherit}
+input[type=text]:focus{outline:2px solid var(--accent2);border-color:transparent}
+.count{color:var(--muted);font-size:.85rem;text-align:left;margin-top:6px}
+.go{width:100%;margin-top:18px;background:var(--accent);color:#fff;border:0;border-radius:12px;padding:16px;font-size:1.15rem;font-weight:800;cursor:pointer;font-family:inherit}
+.go:hover{filter:brightness(1.08)}
+.examples{margin-top:14px;color:var(--muted);font-size:.92rem}
+.examples button{background:none;border:0;color:var(--accent2);cursor:pointer;font-family:inherit;font-size:.92rem;text-decoration:underline;padding:0 2px}
+#results{margin-top:26px;display:none}
+#results h2{font-size:1.35rem;margin-bottom:6px}
+#results .hint{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.hook{display:flex;align-items:center;gap:12px;background:#0b1e35;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.hook .txt{flex:1;font-size:1.08rem}
+.hook .meta{color:var(--muted);font-size:.78rem;white-space:nowrap}
+.copy{background:rgba(0,200,255,.12);color:var(--accent2);border:1px solid rgba(0,200,255,.4);border-radius:10px;padding:7px 16px;cursor:pointer;font-family:inherit;font-weight:700;white-space:nowrap}
+.copy.done{background:rgba(46,204,143,.15);color:var(--ok);border-color:rgba(46,204,143,.5)}
+.caption{background:rgba(255,122,26,.08);border:1px dashed rgba(255,122,26,.5);border-radius:14px;padding:16px;margin-top:18px}
+.caption h3{color:#ffb37a;font-size:1.05rem;margin-bottom:6px}
+.caption .row{display:flex;align-items:center;gap:12px}
+.caption p{flex:1}
+.slot{margin-top:26px;border:1px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);font-size:.9rem}
+section.info{margin-top:38px}
+section.info h2{font-size:1.4rem;margin-bottom:12px;color:var(--accent2)}
+section.info p,section.info li{color:#d6e4f5}
+section.info ul{padding-right:22px;margin:10px 0}
+.faq{margin-top:14px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{color:var(--muted);margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:44px}
+@media(max-width:560px){h1{font-size:1.55rem}.hook{flex-wrap:wrap}.hook .meta{order:3}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge">مجاني - من غير تسجيل</span>
+  <h1>مولّد <span class="hl">هوكس ريلز وشورتس</span> عربي</h1>
+  <p class="sub">اختار النيش، اكتب موضوع الفيديو، وخد 10 هوكس جاهزة بقوالب مثبتة: ممنوع، سر، رقم صادم، سؤال، وقبل وبعد. مع كابشن مقترح ونسخ بضغطة.</p>
+</header>
+
+<main>
+<div class="card">
+  <label>1) اختار النيش</label>
+  <div class="niches" id="niches" role="radiogroup" aria-label="النيش"></div>
+  <label for="topic">2) اكتب موضوع الفيديو</label>
+  <input type="text" id="topic" maxlength="80" placeholder="مثال: ليه السما زرقا؟ أو: أسرع طريقة لعمل الكنافة" autocomplete="off">
+  <div class="count"><span id="charCount">0</span> / 80 حرف</div>
+  <button class="go" id="goBtn">ولّد 10 هوكس</button>
+  <p class="examples">جرّب مثال:
+    <button data-niche="facts" data-topic="حفرة ممنوع الطيران فوقها">حفرة ممنوع الطيران فوقها</button>،
+    <button data-niche="cooking" data-topic="الكنافة النابلسية">الكنافة النابلسية</button>،
+    <button data-niche="business" data-topic="بيع منتجك على واتساب">بيع منتجك على واتساب</button>
+  </p>
+</div>
+
+<div id="results" aria-live="polite">
+  <h2>الهوكس الجاهزة لموضوعك</h2>
+  <p class="hint">انسخ اللي يعجبك، وجرّب توليد تاني لنفس الموضوع عشان تشوف صيغ مختلفة. الهوك الأقوى غالبًا اللي بيفتح سؤال وإجابته في آخر الفيديو.</p>
+  <div id="hookList"></div>
+  <div class="caption">
+    <h3>كابشن مقترح للنشر</h3>
+    <div class="row"><p id="captionText"></p><button class="copy" id="copyCaption">نسخ</button></div>
+  </div>
+</div>
+
+<!-- مساحة محجوزة مستقبلًا لإعلان أو رابط منتج - غير مفعّلة -->
+<div class="slot" id="adSlot" aria-hidden="true">مساحة إعلانية</div>
+
+<section class="info">
+  <h2>إزاي الهوك القوي بيشتغل؟</h2>
+  <p>المشاهد بيقرر في أول ثانيتين يكمل ولا يمرر. الهوك الناجح بيعمل حاجة من خمسة:</p>
+  <ul>
+    <li><strong>ممنوع أو تحذير:</strong> «ممنوع الطيران فوق الحفرة دي» بيخلق فضول فوري: ليه ممنوع؟</li>
+    <li><strong>سر:</strong> «السر اللي محدش بيقوله عن...» بيعد بمعلومة مش متاحة للكل.</li>
+    <li><strong>رقم صادم:</strong> رقم محدد وكبير بيوقف العين أكتر من أي وصف عام.</li>
+    <li><strong>سؤال مباشر:</strong> سؤال المشاهد نفسه سأله قبل كده، وإجابته عندك.</li>
+    <li><strong>قبل وبعد:</strong> مقارنة أو غلطة شائعة مقابل الطريقة الصح.</li>
+  </ul>
+  <p>القاعدة الذهبية: الهوك يفتح حلقة فضول، والفيديو يقفلها في آخر ثانية، والنهاية ترجع للبداية عشان المشاهد يعيد الفيديو.</p>
+</section>
+
+<section class="info faq">
+  <h2>أسئلة شائعة</h2>
+  <details><summary>إيه هو الهوك في الريلز والشورتس؟</summary><p>الهوك هو أول جملة أو أول ثانيتين في الفيديو القصير، ووظيفته يوقف المشاهد عن التمرير ويخليه يكمل لآخر الفيديو.</p></details>
+  <details><summary>الأداة دي بتشتغل إزاي؟</summary><p>بتختار النيش وتكتب الموضوع، والأداة بتركّب موضوعك على قوالب هوكس مثبتة بصيغ مختلفة لكل نيش، وتقترح كابشن جاهز للنشر.</p></details>
+  <details><summary>هل بياناتي بتتخزن أو تتبعت؟</summary><p>لا. كل التوليد بيحصل في متصفحك مباشرة، ومفيش أي بيانات بتتبعت أو تتخزن في أي مكان.</p></details>
+  <details><summary>أقدر أستخدم الهوكس تجاريًا؟</summary><p>أيوه، الهوكس المولّدة تقدر تستخدمها في فيديوهاتك التجارية والشخصية من غير أي قيد.</p></details>
+</section>
+</main>
+
+<footer>مولّد هوكس عربي مجاني لصنّاع الريلز والشورتس والتيك توك</footer>
+</div>
+
+<script>
+"use strict";
+var NICHES = {
+  facts:   {label:"حقائق ومعلومات", tag:"#حقائق #معلومات #هل_تعلم"},
+  cooking: {label:"طبخ ووصفات",     tag:"#طبخ #وصفات #أكل_بيتي"},
+  business:{label:"بيزنس وتسويق",   tag:"#بيزنس #تسويق #ريادة_أعمال"},
+  edu:     {label:"تعليم ومهارات",   tag:"#تعليم #مهارات #تطوير_ذات"},
+  sport:   {label:"رياضة ولياقة",    tag:"#رياضة #لياقة #صحة"},
+  tech:    {label:"تقنية وذكاء اصطناعي", tag:"#تقنية #ذكاء_اصطناعي #تطبيقات"}
+};
+/* قوالب عامة مثبتة - {t} مكان الموضوع */
+var GENERIC = [
+  {kind:"ممنوع",      text:"ممنوع تعمل {t} قبل ما تشوف الفيديو ده"},
+  {kind:"سر",         text:"السر اللي محدش بيقوله عن {t}"},
+  {kind:"رقم صادم",   text:"99% من الناس بتغلط في {t}... وانت غالبًا منهم"},
+  {kind:"سؤال",       text:"ليه {t}؟ الإجابة هتصدمك"},
+  {kind:"قبل وبعد",   text:"كنت بعمل {t} غلط طول عمري... لحد ما عرفت دي"},
+  {kind:"تحذير",      text:"اوعى تبدأ {t} وانت مش عارف الحقيقة دي"},
+  {kind:"فضول",       text:"اللي هيحصل لو جرّبت {t} لمدة أسبوع... محدش توقعه"},
+  {kind:"غلطة شائعة", text:"أكبر غلطة في {t} بتكلفك أكتر ما تتخيل"},
+  {kind:"تحدي",       text:"تحدي: افهم {t} في 30 ثانية بس"},
+  {kind:"كشف",        text:"الحقيقة الكاملة عن {t} في أقل من دقيقة"}
+];
+/* قوالب مخصصة لكل نيش */
+var NICHE_TEMPLATES = {
+  facts: [
+    {kind:"ممنوع", text:"فيه مكان ممنوع تقرب منه بسبب {t}... والسبب مرعب"},
+    {kind:"رقم صادم", text:"{t} بيحصل كل يوم وانت مش واخد بالك"},
+    {kind:"سر", text:"العلماء اكتشفوا حاجة غريبة عن {t} وسكتوا"},
+    {kind:"سؤال", text:"عمرك سألت نفسك: إيه اللي ورا {t}؟"},
+    {kind:"كشف", text:"{t} مش زي ما اتعلمته في المدرسة خالص"}
+  ],
+  cooking: [
+    {kind:"سر", text:"سر الشيفات في {t} اللي بيفرق الطعم كله"},
+    {kind:"غلطة شائعة", text:"بتعمل {t} كده؟ عشان كده طعمه مش بيظبط"},
+    {kind:"قبل وبعد", text:"{t} بمكون واحد زيادة... النتيجة مختلفة تمامًا"},
+    {kind:"رقم صادم", text:"{t} في 10 دقايق بس ومن غير فرن"},
+    {kind:"تحذير", text:"اوعى تحط المكون ده في {t} أبدًا"}
+  ],
+  business: [
+    {kind:"رقم صادم", text:"إزاي {t} ممكن يزود مبيعاتك من غير إعلانات"},
+    {kind:"غلطة شائعة", text:"الغلطة اللي بتخسرك عملاء في {t} كل يوم"},
+    {kind:"سر", text:"اللي الشركات الكبيرة بتعمله في {t} وانت لا"},
+    {kind:"قبل وبعد", text:"قبل ما أعرف {t} كنت بخسر... بعدها اتغير كل حاجة"},
+    {kind:"سؤال", text:"ليه عميلك بيشوف {t} ومش بيشتري؟"}
+  ],
+  edu: [
+    {kind:"رقم صادم", text:"اتعلم {t} في 7 أيام بالطريقة دي بس"},
+    {kind:"غلطة شائعة", text:"بتذاكر {t} غلط... عشان كده بتنساه"},
+    {kind:"سر", text:"الطريقة اللي الأوائل بيستخدموها في {t}"},
+    {kind:"تحدي", text:"لو فهمت {t} من الفيديو ده، انت سابق 90% من الناس"},
+    {kind:"قبل وبعد", text:"من الصفر لاحتراف {t}: أول خطوة بس هي الصعبة"}
+  ],
+  sport: [
+    {kind:"تحذير", text:"اوعى تعمل {t} بالشكل ده، هتتصاب"},
+    {kind:"رقم صادم", text:"30 يوم من {t}... شوف الفرق بنفسك"},
+    {kind:"غلطة شائعة", text:"سبب إن {t} مش بيجيب نتيجة معاك"},
+    {kind:"سر", text:"اللي المدربين مش بيقولوه عن {t}"},
+    {kind:"قبل وبعد", text:"كنت فاكر {t} صعب... طلع الموضوع في التكنيك"}
+  ],
+  tech: [
+    {kind:"سر", text:"خاصية مخفية في {t} هتغير طريقة شغلك"},
+    {kind:"رقم صادم", text:"{t} بيعمل في دقيقة اللي كان بياخد منك ساعة"},
+    {kind:"تحذير", text:"قبل ما تستخدم {t}، اعرف الخطر ده"},
+    {kind:"قبل وبعد", text:"جربت {t} أسبوع كامل... دي النتيجة الصادقة"},
+    {kind:"سؤال", text:"هل {t} يستاهل الضجة دي كلها؟ جربنا بنفسنا"}
+  ]
+};
+function cleanTopic(t){
+  return (t||"").replace(/\s+/g," ").trim().replace(/[؟?!.،]+$/,"").trim();
+}
+function fill(template, topic){ return template.split("{t}").join(topic); }
+function shuffle(arr, seed){
+  var a = arr.slice(), s = seed || 1;
+  for(var i=a.length-1;i>0;i--){ s=(s*1103515245+12345)%2147483648; var j=s%(i+1); var tmp=a[i]; a[i]=a[j]; a[j]=tmp; }
+  return a;
+}
+function generateHooks(nicheKey, rawTopic, seed){
+  var topic = cleanTopic(rawTopic);
+  if(!topic) return [];
+  var s = seed || Date.now()%2147483647;
+  var nichePicked = shuffle(NICHE_TEMPLATES[nicheKey]||[], s).slice(0,5);
+  var genericPicked = shuffle(GENERIC, s+7919).slice(0,10-nichePicked.length);
+  var picked = shuffle(nichePicked.concat(genericPicked), s+104729);
+  return picked.map(function(t){ return {kind:t.kind, text:fill(t.text, topic)}; });
+}
+function suggestCaption(nicheKey, rawTopic, hookText){
+  var topic = cleanTopic(rawTopic);
+  var tags = (NICHES[nicheKey]||{}).tag || "";
+  return hookText + " 👀\nشوف الفيديو للآخر وقولنا رأيك في التعليقات 👇\n" + tags + " #ريلز #شورتس";
+}
+if (typeof document !== "undefined") {
+  var currentNiche = "facts";
+  var nichesEl = document.getElementById("niches");
+  Object.keys(NICHES).forEach(function(key){
+    var b = document.createElement("button");
+    b.className = "niche" + (key===currentNiche ? " active" : "");
+    b.textContent = NICHES[key].label;
+    b.setAttribute("role","radio");
+    b.addEventListener("click", function(){
+      currentNiche = key;
+      nichesEl.querySelectorAll(".niche").forEach(function(x){x.classList.remove("active");});
+      b.classList.add("active");
+    });
+    nichesEl.appendChild(b);
+  });
+  var topicEl = document.getElementById("topic");
+  var countEl = document.getElementById("charCount");
+  topicEl.addEventListener("input", function(){ countEl.textContent = topicEl.value.length; });
+  function copyText(text, btn){
+    function done(){ btn.textContent="اتنسخ ✓"; btn.classList.add("done");
+      setTimeout(function(){btn.textContent="نسخ";btn.classList.remove("done");},1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta);
+      ta.select(); try{document.execCommand("copy");}catch(e){} document.body.removeChild(ta); done();
+    }
+  }
+  function render(){
+    var topic = cleanTopic(topicEl.value);
+    if(!topic){ topicEl.focus(); topicEl.style.outline="2px solid #ff7a1a"; return; }
+    topicEl.style.outline="";
+    var hooks = generateHooks(currentNiche, topic);
+    var list = document.getElementById("hookList");
+    list.innerHTML = "";
+    hooks.forEach(function(h){
+      var row=document.createElement("div"); row.className="hook";
+      var txt=document.createElement("span"); txt.className="txt"; txt.textContent=h.text;
+      var meta=document.createElement("span"); meta.className="meta";
+      meta.textContent=h.kind+" - "+h.text.length+" حرف";
+      var btn=document.createElement("button"); btn.className="copy"; btn.textContent="نسخ";
+      btn.addEventListener("click", function(){ copyText(h.text, btn); });
+      row.appendChild(txt); row.appendChild(meta); row.appendChild(btn);
+      list.appendChild(row);
+    });
+    var cap = suggestCaption(currentNiche, topic, hooks[0].text);
+    document.getElementById("captionText").textContent = cap;
+    var capBtn=document.getElementById("copyCaption");
+    capBtn.onclick=function(){ copyText(cap, capBtn); };
+    var res=document.getElementById("results");
+    res.style.display="block";
+    res.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+  document.getElementById("goBtn").addEventListener("click", render);
+  topicEl.addEventListener("keydown", function(e){ if(e.key==="Enter") render(); });
+  document.querySelectorAll(".examples button").forEach(function(b){
+    b.addEventListener("click", function(){
+      currentNiche=b.getAttribute("data-niche");
+      nichesEl.querySelectorAll(".niche").forEach(function(x,i){
+        x.classList.toggle("active", Object.keys(NICHES)[i]===currentNiche);
+      });
+      topicEl.value=b.getAttribute("data-topic");
+      countEl.textContent=topicEl.value.length;
+      render();
+    });
+  });
+}
+</script>
+</body>
+</html>
